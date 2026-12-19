@@ -53,7 +53,7 @@ I design and ship **AI-powered backend systems, APIs, agentic workflows and depl
 </picture>
 
 <!--UPDATED:start-->
-<sub>Auto-updated by GitHub Actions · last run 19 Dec 2026, 10:39 IST</sub>
+<sub>Auto-updated by GitHub Actions · last run 19 Dec 2026, 17:31 IST</sub>
 <!--UPDATED:end-->
 
 </div>
@@ -137,7 +137,7 @@ I design and ship **AI-powered backend systems, APIs, agentic workflows and depl
 <!--RECENT_REPOS:start-->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [**IGOD-Organisation-Data-Scraping**](https://github.com/abhijai7088/IGOD-Organisation-Data-Scraping) | India Government Organisations Directory (iGOD) A clean, analysis-ready snapshot of... | Jupyter Notebook | 2 days ago |
+| [**IGOD-Organisation-Data-Scraping**](https://github.com/abhijai7088/IGOD-Organisation-Data-Scraping) | India Government Organisations Directory (iGOD) A clean, analysis-ready snapshot of... | Jupyter Notebook | 3 days ago |
 | [**LLM-Integration-Data-Pipeline**](https://github.com/abhijai7088/LLM-Integration-Data-Pipeline) | Production-ready Python pipeline for ingesting TXT, PDF, and web data, extracting... | Python | 7 months ago |
 | [**voice-ai-agent**](https://github.com/abhijai7088/voice-ai-agent) | Voice-controlled local AI agent using Whisper and Ollama that transcribes audio,... | Python | 8 months ago |
 | [**AI-TRAE-Brain**](https://github.com/abhijai7088/AI-TRAE-Brain) | AI-TRAE Brain is a multi-agent AI-powered smart monitoring system that integrates... | JavaScript | 9 months ago |
@@ -148,7 +148,7 @@ I design and ship **AI-powered backend systems, APIs, agentic workflows and depl
 ## ⚡ Latest public activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed to [abhijai7088/abhijai7088](https://github.com/abhijai7088/abhijai7088) <sub>· 2 days ago</sub>
+1. ⬆️ Pushed to [abhijai7088/abhijai7088](https://github.com/abhijai7088/abhijai7088) <sub>· 3 days ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 ---
