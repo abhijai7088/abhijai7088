@@ -53,7 +53,7 @@ I design and ship **AI-powered backend systems, APIs, agentic workflows and depl
 </picture>
 
 <!--UPDATED:start-->
-<sub>Auto-updated by GitHub Actions · last run 21 Dec 2026, 03:05 IST</sub>
+<sub>Auto-updated by GitHub Actions · last run 21 Dec 2026, 11:07 IST</sub>
 <!--UPDATED:end-->
 
 </div>
@@ -137,7 +137,7 @@ I design and ship **AI-powered backend systems, APIs, agentic workflows and depl
 <!--RECENT_REPOS:start-->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [**Innovadors**](https://github.com/abhijai7088/Innovadors) | test plateform | HTML | 3 hours ago |
+| [**Innovadors**](https://github.com/abhijai7088/Innovadors) | test plateform | HTML | 11 hours ago |
 | [**IGOD-Organisation-Data-Scraping**](https://github.com/abhijai7088/IGOD-Organisation-Data-Scraping) | India Government Organisations Directory (iGOD) A clean, analysis-ready snapshot of... | Jupyter Notebook | 4 days ago |
 | [**LLM-Integration-Data-Pipeline**](https://github.com/abhijai7088/LLM-Integration-Data-Pipeline) | Production-ready Python pipeline for ingesting TXT, PDF, and web data, extracting... | Python | 7 months ago |
 | [**voice-ai-agent**](https://github.com/abhijai7088/voice-ai-agent) | Voice-controlled local AI agent using Whisper and Ollama that transcribes audio,... | Python | 8 months ago |
